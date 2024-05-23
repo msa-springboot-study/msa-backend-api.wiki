@@ -1,4 +1,5 @@
-### 스프링으로 하는 마이크로서비스 구축: wiki/
+### 스프링으로 하는 마이크로서비스 구축
+
 - [README.md](wiki/README.md)
 - [분류](wiki/Categories/)
   - [블로그](wiki/Categories/Blog/)
